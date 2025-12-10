@@ -2,5 +2,7 @@ import { defineConfig } from "vite";
 import { fresh } from "@fresh/plugin-vite";
 
 export default defineConfig({
-  plugins: [fresh()],
+  plugins: [fresh({
+    serverEntry: "./main.tsx",
+  })],
 });
